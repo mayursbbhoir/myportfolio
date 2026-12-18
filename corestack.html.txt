@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Core Stack | Mayur Bhoir</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><strong>Mayur Bhoir</strong></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="corestack.html" class="active">Core Stack</a>
+            <a href="exploreprojects.html">Explore Projects</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <span class="badge">Technologies & Tools</span>
+            <h1>Core Competencies</h1>
+        </section>
+
+        <section class="skills-showcase">
+            <div class="skill-category">
+                <h3>Web Basics</h3>
+                <div class="tag-cloud">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+            
+            <div class="skill-category">
+                <h3>DevOps & Cloud Core</h3>
+                <div class="tag-cloud">
+                    <span>Git / GitHub</span>
+                    <span>Docker Basics</span>
+                    <span>Linux Fundamentals</span>
+                    <span>Automation Concepts</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Mayur Bhoir. Building step by step.</p>
+    </footer>
+</body>
+</html>

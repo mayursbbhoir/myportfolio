@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Projects | Mayur Bhoir</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><strong>Mayur Bhoir</strong></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="corestack.html">Core Stack</a>
+            <a href="exploreprojects.html" class="active">Explore Projects</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <span class="badge">Featured Infrastructure & Labs</span>
+            <h1>Projects</h1>
+        </section>
+
+        <!-- The grid container where your script dynamically injects labs -->
+        <section class="grid">
+            <!-- Dynamic project cards load here via JS -->
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Mayur Bhoir. Building step by step.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

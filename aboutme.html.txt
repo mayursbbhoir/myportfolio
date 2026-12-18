@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Mayur Bhoir</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><strong>Mayur Bhoir</strong></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About Me</a>
+            <a href="corestack.html">Core Stack</a>
+            <a href="exploreprojects.html">Explore Projects</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <span class="badge">My Journey</span>
+            <h1>About Me</h1>
+        </section>
+
+        <section class="content-narrative">
+            <div class="narrative-block">
+                <p>I am a Bachelors of Computer Engineering graduate with hands-on experience building automated, cloud-native environments. I bridge the gap between application environments and infrastructure by engineering Jenkins declarative CI/CD pipelines, containerizing systems with Docker, and provisioning hosting solutions on AWS cloud platforms.</p>
+                <p>Driven by data and operational visibility, I also specialize in setting up centralized log management and real-time threat monitoring systems using the ELK Stack. I am eager to contribute my automation skills to engineering workflows while continuing to learn and implement robust, scalable infrastructure.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Mayur Bhoir. Building step by step.</p>
+    </footer>
+</body>
+</html>
