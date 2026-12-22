@@ -1,443 +1,92 @@
-/* =========================================================================
- 1. GLOBAL SYSTEM VARIABLES & ROOT RESETS
- ========================================================================= 
-*/
-:root {
- --bg-color: #0b0f19;
- --card-bg: #111827;
- --card-border: #1f2937;
- --text-color: #f3f4f6;
- --accent-color: #38bdf8;
- --accent-glow: rgba(56, 189, 248, 0.15);
- --muted-color: #9ca3af;
- --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-}
-body {
- font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
- background-color: var(--bg-color);
- color: var(--text-color);
- margin: 0;
- padding: 0;
- line-height: 1.6;
- overflow-x: hidden;
-}
-main {
- max-width: 1100px;
- margin: 0 auto;
- padding: 0 2rem 4rem 2rem;
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3d1e2e">
+  <meta name="description" content="Discover elegant sarees, Paithani, ethnic wear and contemporary styles at Gavdevi Fashion Center.">
+  <title>Gavdevi Fashion Center — Tradition, styled for today</title>
+  <link rel="icon" type="image/svg+xml" href="images/gavdevi-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topline">A little celebration in every outfit <span>✦</span> Free shipping on orders above ₹999</div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Gavdevi Fashion Center home"><span class="brand-mark" aria-hidden="true">G</span><span>GAVDEVI<small>FASHION CENTER</small></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#collections">Shop all</a><a href="#collections" data-nav-filter="sarees">Sarees</a><a href="#collections" data-nav-filter="ethnic">Ethnic wear</a><a href="#collections" data-nav-filter="western">Western</a><a href="#lookbook">Lookbook</a>
+    </nav>
+    <div class="header-actions">
+      <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Find your look…" aria-label="Search collections"></label>
+      <button class="cart-trigger" id="cartToggleBtn" aria-label="Open shopping bag">Bag <span id="cartCount">0</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE NEW SEASON · 2026</p>
+        <h1>Wear the feeling.<br><em>Own the moment.</em></h1>
+        <p class="hero-desc">Thoughtful styles for celebrations, everyday magic and everything in between.</p>
+        <a class="button button-dark" href="#collections">Explore the collection <span>↗</span></a>
+        <div class="hero-note"><span class="note-line"></span><span>Made to be remembered</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo"><img src="images/campaign-snehal-green.png" alt="Model wearing a green traditional saree"></div>
+        <div class="hero-stamp"><span>NEW</span><strong>ARRIVALS</strong><small>THE GAVDEVI FASHION CENTER EDIT</small></div>
+        <div class="hero-side-note">STYLE THAT SPEAKS FOR YOU · GAVDEVI FASHION CENTER</div>
+      </div>
+    </section>
 
-/* =========================================================================
- 2. SITE-WIDE STICKY NAVIGATION HEADER
- ========================================================================= 
-*/
-header {
- display: flex;
- justify-content: space-between;
- align-items: center;
- padding: 1.5rem 2rem;
- max-width: 1100px;
- margin: 0 auto;
- position: sticky;
- top: 0;
- background-color: rgba(11, 15, 25, 0.8);
- backdrop-filter: blur(12px);
- border-bottom: 1px solid rgba(31, 41, 55, 0.4);
- box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
- z-index: 100;
-}
-.logo {
- font-size: 1.25rem;
- letter-spacing: -0.5px;
-}
-.logo strong {
- color: var(--text-color);
- font-weight: 700;
- background: linear-gradient(to right, var(--text-color), var(--accent-color));
- -webkit-background-clip: text;
- -webkit-text-fill-color: transparent;
-}
-nav {
- display: flex;
- align-items: center;
- position: relative;
-}
-nav a {
- color: var(--muted-color);
- text-decoration: none;
- margin-left: 1.5rem;
- font-weight: 500;
- font-size: 0.95rem;
- position: relative;
- padding: 0.5rem 0.25rem;
- transition: var(--transition);
-}
-nav a:hover {
- color: var(--accent-color);
-}
-/* Micro-interaction sliding underline effect */
-nav a::after {
- content: '';
- position: absolute;
- width: 100%;
- transform: scaleX(0);
- height: 2px;
- bottom: 0;
- left: 0;
- background-color: var(--accent-color);
- transform-origin: bottom right;
- transition: transform 0.25s ease-out;
-}
-nav a:hover::after {
- transform: scaleX(1);
- transform-origin: bottom left;
-}
-/* Hard navigation page-active lock state */
-nav a.active {
- color: var(--accent-color) !important;
- font-weight: 600;
-}
-nav a.active::after {
- transform: scaleX(1);
-}
+    <section class="promise-row" aria-label="Store highlights">
+      <div><span>✳</span><p><strong>Curated with care</strong><small>Styles worth keeping</small></p></div>
+      <div><span>◇</span><p><strong>For every occasion</strong><small>Everyday to extraordinary</small></p></div>
+      <div><span>♡</span><p><strong>Made to feel special</strong><small>Find your kind of beautiful</small></p></div>
+    </section>
 
-/* =========================================================================
- 3. INNER SUB-PAGE REUSABLE HEADERS (For About, Stack, & Projects Pages)
- ========================================================================= 
-*/
-.page-header {
- margin-top: 4rem;
- margin-bottom: 3rem;
- text-align: left;
-}
-.page-header h1 {
- font-size: 2.75rem;
- letter-spacing: -1px;
- margin: 0.5rem 0 0 0;
-}
+    <section class="collections section-shell" id="collections">
+      <div class="section-heading"><div><p class="eyebrow">FIND YOUR SIGNATURE</p><h2>Explore the collections</h2></div><p class="section-aside">A considered edit of pieces<br>you’ll reach for again and again.</p></div>
+      <div class="filter-row">
+        <div class="pills" id="categoryBar">
+          <button class="cat-pill active" data-filter="all">Everything</button>
+          <button class="cat-pill" data-filter="sarees">Sarees & Paithani</button>
+          <button class="cat-pill" data-filter="ethnic">Ethnic & Marathi</button>
+          <button class="cat-pill" data-filter="western">Western</button>
+          <button class="cat-pill" data-filter="trending">Trending</button>
+        </div>
+        <label class="select-wrap"><span class="sr-only">Filter category</span><select id="categoryFilter"><option value="all">All collections</option><option value="sarees">Sarees</option><option value="ethnic">Ethnic wear</option><option value="western">Western</option><option value="trending">Trending</option></select></label>
+      </div>
+      <div class="section-meta"><span id="resultCount">12 collections</span><span>HANDPICKED FOR YOU</span></div>
+      <div id="shopGrid" class="product-grid" aria-live="polite"></div>
+    </section>
 
-/* =========================================================================
- 4. HOME PAGE ENGINE SECTION (index.html Specific)
- ========================================================================= 
-*/
-.hero-container {
- display: flex;
- align-items: center;
- justify-content: space-between;
- gap: 3rem;
- padding: 6rem 0;
-}
-.hero-text-side {
- flex: 1.2;
-}
-.hero-image-side {
- flex: 0.8;
- display: flex;
- justify-content: center;
- align-items: center;
-}
-.hero-text-side h1 {
- font-size: 3.5rem;
- line-height: 1.15;
- margin: 0 0 1rem 0;
- letter-spacing: -1px;
-}
-.hero-tagline {
- color: var(--muted-color);
- font-size: 1.2rem;
- margin-bottom: 2.5rem;
- max-width: 620px;
-}
-/* Profile Photo Frame & Effects */
-.profile-frame {
- position: relative;
- width: 280px;
- height: 280px;
- border-radius: 2rem;
- overflow: hidden;
- box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
- transition: var(--transition);
-}
-.profile-frame::after {
- content: '';
- position: absolute;
- inset: 0;
- border: 2px solid var(--accent-color);
- border-radius: 2rem;
- opacity: 0.3;
- transition: var(--transition);
-}
-.profile-frame:hover {
- transform: translateY(-5px);
- box-shadow: 0 25px 50px var(--accent-glow);
-}
-.profile-frame:hover::after {
- opacity: 1;
-}
-.profile-img {
- width: 100%;
- height: 100%;
- object-fit: cover;
- object-position: top center;
- filter: grayscale(20%);
- transition: var(--transition);
-}
-.profile-frame:hover .profile-img {
- filter: grayscale(0%);
-}
+    <section class="lookbook" id="lookbook">
+      <div class="lookbook-copy"><p class="eyebrow">THE GAVDEVI FASHION CENTER EDIT</p><h2>Every look has<br>a story to tell.</h2><p>Meet the faces and favourites behind our latest arrivals. Find a look that feels like you.</p><a href="#collections" class="text-link">Discover your next look <span>↗</span></a></div>
+      <div class="lookbook-images">
+        <img src="images/campaign-diksha-maroon.webp" alt="Gavdevi Fashion Center new arrival in maroon" loading="lazy">
+        <img src="images/campaign-vrushali-red.webp" alt="Traditional festive saree look" loading="lazy">
+        <img src="images/campaign-prachi-saree.png" alt="Festive saree look from Gavdevi Fashion Center" loading="lazy">
+      </div>
+    </section>
+    <section class="closing-note"><p class="eyebrow">YOUR STYLE, YOUR STORY</p><h2>Here’s to dressing<br><em>like yourself.</em></h2><a href="#collections" class="button button-light">Shop the edit <span>↗</span></a></section>
+  </main>
 
-/* =========================================================================
- 5. ABOUT PAGE ENGINE SECTION (about.html Specific)
- ========================================================================= 
-*/
-.content-narrative {
- background-color: var(--card-bg);
- border: 1px solid var(--card-border);
- padding: 2.5rem;
- border-radius: 1rem;
- max-width: 800px;
-}
-.narrative-block p {
- font-size: 1.1rem;
- color: var(--text-color);
- margin-bottom: 1.5rem;
- opacity: 0.9;
-}
-.narrative-block p:last-child {
- margin-bottom: 0;
-}
+  <footer class="site-footer">
+    <div class="footer-main"><div class="footer-brand"><a class="brand brand-light" href="#top" aria-label="Gavdevi Fashion Center home"><span class="brand-mark" aria-hidden="true">G</span><span>GAVDEVI<small>FASHION CENTER</small></span></a><p>Gavdevi Fashion Center — celebrating tradition, confidence and your own beautiful style.</p></div>
+      <div><h3>Explore</h3><a href="#collections">All collections</a><a href="#collections" data-footer-filter="sarees">Sarees & Paithani</a><a href="#collections" data-footer-filter="ethnic">Ethnic wear</a><a href="#collections" data-footer-filter="western">Western styles</a></div>
+      <div><h3>Help</h3><a href="#top">Contact us</a><a href="#top">Shipping information</a><a href="#top">Returns & exchanges</a></div>
+      <div><h3>Stay in the loop</h3><p>New arrivals, fresh edits and a little inspiration.</p><a class="text-link footer-link" href="#top">Say hello ↗</a></div>
+    </div><div class="footer-bottom"><span>© 2026 Gavdevi Fashion Center. All rights reserved.</span><span>MADE FOR THE WAY YOU FEEL.</span></div>
+  </footer>
 
-/* =========================================================================
- 6. CORE STACK SECTION (corestack.html & Shared Layout Components)
- ========================================================================= 
-*/
-.skills-showcase {
- display: grid;
- grid-template-columns: 1fr 1fr;
- gap: 2rem;
-}
-.skill-category {
- background-color: var(--card-bg);
- border: 1px solid var(--card-border);
- padding: 1.5rem;
- border-radius: 1rem;
-}
-.skill-category h3 {
- margin: 0 0 1rem 0;
- font-size: 1.1rem;
- color: var(--accent-color);
-}
-.tag-cloud {
- display: flex;
- flex-wrap: wrap;
- gap: 0.75rem;
-}
-.tag-cloud span {
- background-color: rgba(255, 255, 255, 0.04);
- border: 1px solid var(--card-border);
- padding: 0.4rem 0.9rem;
- border-radius: 0.5rem;
- font-size: 0.85rem;
-}
-
-/* =========================================================================
- 7. DYNAMIC PROJECTS GRID ENGINE (exploreprojects.html & Card Elements)
- ========================================================================= 
-*/
-.grid {
- display: grid;
- grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
- gap: 1.5rem;
-}
-.card {
- background-color: var(--card-bg);
- border: 1px solid var(--card-border);
- padding: 2rem;
- border-radius: 1rem;
- transition: var(--transition);
-}
-.card:hover {
- transform: translateY(-4px);
- border-color: rgba(56, 189, 248, 0.4);
- box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
-}
-.card h3 {
- margin: 0 0 0.75rem 0;
- font-size: 1.25rem;
-}
-.card p {
- color: var(--muted-color);
- font-size: 0.95rem;
- margin: 0;
-}
-
-/* =========================================================================
- 8. COMPONENT ATOMS (Buttons, Badges & Connect Links)
- ========================================================================= 
-*/
-.badge {
- display: inline-block;
- background-color: rgba(56, 189, 248, 0.1);
- color: var(--accent-color);
- padding: 0.35rem 0.85rem;
- border-radius: 2rem;
- font-size: 0.8rem;
- font-weight: 600;
- margin-bottom: 1.5rem;
- border: 1px solid rgba(56, 189, 248, 0.2);
-}
-.cta-group {
- display: flex;
- gap: 1rem;
-}
-.btn {
- display: inline-block;
- padding: 0.85rem 1.75rem;
- border-radius: 0.5rem;
- font-weight: 600;
- text-decoration: none;
- font-size: 0.95rem;
- transition: var(--transition);
-}
-.btn-primary {
- background-color: var(--accent-color);
- color: #0b0f19;
-}
-.btn-primary:hover {
- background-color: #7dd3fc;
- transform: translateY(-2px);
-}
-.btn-secondary {
- border: 1px solid var(--card-border);
- color: var(--text-color);
- background-color: rgba(255, 255, 255, 0.02);
-}
-.btn-secondary:hover {
- border-color: var(--accent-color);
- color: var(--accent-color);
-}
-section h2 {
- font-size: 1.75rem;
- letter-spacing: -0.5px;
- border-bottom: 1px solid var(--card-border);
- padding-bottom: 0.75rem;
- margin-bottom: 2rem;
-}
-section {
- margin-top: 6rem;
-}
-/* Contact Module Links */
-.contact-prompt {
- color: var(--muted-color);
- max-width: 600px;
- margin-bottom: 2rem;
-}
-.contact-methods {
- display: flex;
- gap: 1rem;
-}
-.contact-card {
- display: flex;
- align-items: center;
- gap: 1rem;
- background-color: var(--card-bg);
- border: 1px solid var(--card-border);
- padding: 1rem 1.5rem;
- border-radius: 0.75rem;
- color: var(--text-color);
- text-decoration: none;
- transition: var(--transition);
- font-weight: 500;
-}
-.contact-card i {
- color: var(--accent-color);
- font-size: 1.2rem;
-}
-.contact-card:hover {
- border-color: var(--accent-color);
- background-color: rgba(56, 189, 248, 0.02);
-}
-footer {
- text-align: center;
- padding: 4rem 2rem 2rem 2rem;
- color: var(--muted-color);
- font-size: 0.85rem;
- border-top: 1px solid var(--card-border);
- max-width: 1100px;
- margin: 4rem auto 0 auto;
-}
-
-/* =========================================================================
- 9. GLOBAL RESPONSIVE MEDIA BREAKPOINTS
- ========================================================================= 
-*/
-@media (max-width: 768px) {
- header {
- flex-direction: column;
- gap: 1rem;
- padding: 1.25rem 1rem;
- text-align: center;
- }
- nav {
- flex-wrap: wrap;
- justify-content: center;
- gap: 0.5rem 1rem;
- }
- nav a {
- margin-left: 0 !important;
- font-size: 0.85rem;
- }
- .page-header {
- margin-top: 2rem;
- text-align: center;
- }
- .page-header h1 {
- font-size: 2.2rem;
- }
- .hero-container {
- flex-direction: column-reverse;
- text-align: center;
- padding: 3rem 0;
- gap: 2rem;
- }
- .hero-text-side h1 {
- font-size: 2.5rem;
- }
- .cta-group {
- justify-content: center;
- }
- .content-narrative {
- padding: 1.5rem;
- }
- .skills-showcase {
- grid-template-columns: 1fr;
- }
- .profile-frame {
- width: 220px;
- height: 220px;
- }
-}
-
-/* =========================================================================
- 10. ADVANCED PORTFOLIO CARDS & HOVER INTERACTIONS
- ========================================================================= 
-*/
-/* Feature-Rich Project Card Overrides */
-.card {
- position: relative;
- display: flex;
- flex-direction: column;
- justify-content: space-between;
- overflow: hidden;
- background: linear-gradient(145deg, #111827, #0f1420);
- z-index: 1;
-}
-/* Accent Glow Accentuation Track */
-.card::before {
- content: '';
- position: absolute;
- top: 0;
- left: 0;
- width: 100%;
- height: 100%;
- background: radial-gradient(800px circle at var(--mouse-x, 0px) var(--mouse-y, 0px), rgba(56, 189, 248, 0.06), transparent 40%);
+  <div id="cartOverlay" class="overlay hidden"></div>
+  <aside id="cartDrawer" class="cart-drawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your bag <span id="drawerItemCount"></span></h2></div><button id="closeCartBtn" class="close-btn" aria-label="Close bag">×</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="drawer-foot"><div class="subtotal"><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div><p>Shipping and taxes calculated at checkout.</p><button id="checkoutBtn" class="button button-dark full-width">Continue to checkout ↗</button></div>
+  </aside>
+  <div id="quickViewModal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Collection details"><div class="modal-card"><button id="closeModalBtn" class="close-btn modal-close" aria-label="Close preview">×</button><div id="modalBody" class="modal-body"></div></div></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
