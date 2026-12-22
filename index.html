@@ -1,92 +1,103 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#3d1e2e">
-  <meta name="description" content="Discover elegant sarees, Paithani, ethnic wear and contemporary styles at Gavdevi Fashion Center.">
-  <title>Gavdevi Fashion Center — Tradition, styled for today</title>
-  <link rel="icon" type="image/svg+xml" href="images/gavdevi-mark.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mayur Bhoir | DevOps Enthusiast</title>
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cloudflare.com">
 </head>
 <body>
-  <div class="topline">A little celebration in every outfit <span>✦</span> Free shipping on orders above ₹999</div>
-  <header class="site-header" id="top">
-    <a class="brand" href="#top" aria-label="Gavdevi Fashion Center home"><span class="brand-mark" aria-hidden="true">G</span><span>GAVDEVI<small>FASHION CENTER</small></span></a>
-    <nav class="main-nav" aria-label="Main navigation">
-      <a href="#collections">Shop all</a><a href="#collections" data-nav-filter="sarees">Sarees</a><a href="#collections" data-nav-filter="ethnic">Ethnic wear</a><a href="#collections" data-nav-filter="western">Western</a><a href="#lookbook">Lookbook</a>
-    </nav>
-    <div class="header-actions">
-      <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Find your look…" aria-label="Search collections"></label>
-      <button class="cart-trigger" id="cartToggleBtn" aria-label="Open shopping bag">Bag <span id="cartCount">0</span></button>
-    </div>
-  </header>
-  <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow">THE NEW SEASON · 2026</p>
-        <h1>Wear the feeling.<br><em>Own the moment.</em></h1>
-        <p class="hero-desc">Thoughtful styles for celebrations, everyday magic and everything in between.</p>
-        <a class="button button-dark" href="#collections">Explore the collection <span>↗</span></a>
-        <div class="hero-note"><span class="note-line"></span><span>Made to be remembered</span></div>
-      </div>
-      <div class="hero-visual">
-        <div class="hero-photo"><img src="images/campaign-snehal-green.png" alt="Model wearing a green traditional saree"></div>
-        <div class="hero-stamp"><span>NEW</span><strong>ARRIVALS</strong><small>THE GAVDEVI FASHION CENTER EDIT</small></div>
-        <div class="hero-side-note">STYLE THAT SPEAKS FOR YOU · GAVDEVI FASHION CENTER</div>
-      </div>
-    </section>
 
-    <section class="promise-row" aria-label="Store highlights">
-      <div><span>✳</span><p><strong>Curated with care</strong><small>Styles worth keeping</small></p></div>
-      <div><span>◇</span><p><strong>For every occasion</strong><small>Everyday to extraordinary</small></p></div>
-      <div><span>♡</span><p><strong>Made to feel special</strong><small>Find your kind of beautiful</small></p></div>
-    </section>
+    <header>
+        <div class="logo"><strong>Mayur Bhoir</strong></div>
+        <nav>
+            <a href="#about">About Me</a>
+            <a href="#skills">Core Stack</a>
+            <a href="#projects">Explore Projects</a>
+            <a href="#contact">Connect</a>
+        </nav>
+    </header>
 
-    <section class="collections section-shell" id="collections">
-      <div class="section-heading"><div><p class="eyebrow">FIND YOUR SIGNATURE</p><h2>Explore the collections</h2></div><p class="section-aside">A considered edit of pieces<br>you’ll reach for again and again.</p></div>
-      <div class="filter-row">
-        <div class="pills" id="categoryBar">
-          <button class="cat-pill active" data-filter="all">Everything</button>
-          <button class="cat-pill" data-filter="sarees">Sarees & Paithani</button>
-          <button class="cat-pill" data-filter="ethnic">Ethnic & Marathi</button>
-          <button class="cat-pill" data-filter="western">Western</button>
-          <button class="cat-pill" data-filter="trending">Trending</button>
-        </div>
-        <label class="select-wrap"><span class="sr-only">Filter category</span><select id="categoryFilter"><option value="all">All collections</option><option value="sarees">Sarees</option><option value="ethnic">Ethnic wear</option><option value="western">Western</option><option value="trending">Trending</option></select></label>
-      </div>
-      <div class="section-meta"><span id="resultCount">12 collections</span><span>HANDPICKED FOR YOU</span></div>
-      <div id="shopGrid" class="product-grid" aria-live="polite"></div>
-    </section>
+    <main>
+        <!-- Hero Section with Avatar/Photo Split Layout -->
+        <section class="hero-container">
+            <div class="hero-text-side">
+                <span class="badge">Learning & Growing</span>
+                <h1>A DevOps Enthusiast</h1>
+                <p class="hero-tagline">I am deeply passionate about automating infrastructure, exploring CI/CD systems, and understanding how modern cloud engineering solves complex scale problems.</p>
+                <div class="cta-group">
+                    <a href="#contact" class="btn btn-primary" id="click-btn">Let's Connect</a>
+                    <a href="#projects" class="btn btn-secondary">View My Journey</a>
+                </div>
+            </div>
+            <div class="hero-image-side">
+                <div class="profile-frame">
+                    <!-- Replace this image URL with your actual photo path later (e.g., "my-photo.jpg") -->
+                    <img src="https://unsplash.com" alt="Mayur Bhoir Profile Photo" class="profile-img">
+                </div>
+            </div>
+        </section>
 
-    <section class="lookbook" id="lookbook">
-      <div class="lookbook-copy"><p class="eyebrow">THE GAVDEVI FASHION CENTER EDIT</p><h2>Every look has<br>a story to tell.</h2><p>Meet the faces and favourites behind our latest arrivals. Find a look that feels like you.</p><a href="#collections" class="text-link">Discover your next look <span>↗</span></a></div>
-      <div class="lookbook-images">
-        <img src="images/campaign-diksha-maroon.webp" alt="Gavdevi Fashion Center new arrival in maroon" loading="lazy">
-        <img src="images/campaign-vrushali-red.webp" alt="Traditional festive saree look" loading="lazy">
-        <img src="images/campaign-prachi-saree.png" alt="Festive saree look from Gavdevi Fashion Center" loading="lazy">
-      </div>
-    </section>
-    <section class="closing-note"><p class="eyebrow">YOUR STYLE, YOUR STORY</p><h2>Here’s to dressing<br><em>like yourself.</em></h2><a href="#collections" class="button button-light">Shop the edit <span>↗</span></a></section>
-  </main>
+        <!-- About Me Section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>"I am a Bachelors of Computer Engineering graduate with hands-on experience building automated, cloud-native environments. I bridge the gap between application environments and infrastructure by engineering Jenkins declarative CI/CD pipelines, containerizing systems with Docker, and provisioning hosting solutions on AWS cloud platforms. Driven by data and operational visibility, I also specialize in setting up centralized log management and real-time threat monitoring systems using the ELK Stack. I am eager to contribute my automation skills to engineering workflows while continuing to learn and implement robust, scalable infrastructure."</p>
+        </section>
 
-  <footer class="site-footer">
-    <div class="footer-main"><div class="footer-brand"><a class="brand brand-light" href="#top" aria-label="Gavdevi Fashion Center home"><span class="brand-mark" aria-hidden="true">G</span><span>GAVDEVI<small>FASHION CENTER</small></span></a><p>Gavdevi Fashion Center — celebrating tradition, confidence and your own beautiful style.</p></div>
-      <div><h3>Explore</h3><a href="#collections">All collections</a><a href="#collections" data-footer-filter="sarees">Sarees & Paithani</a><a href="#collections" data-footer-filter="ethnic">Ethnic wear</a><a href="#collections" data-footer-filter="western">Western styles</a></div>
-      <div><h3>Help</h3><a href="#top">Contact us</a><a href="#top">Shipping information</a><a href="#top">Returns & exchanges</a></div>
-      <div><h3>Stay in the loop</h3><p>New arrivals, fresh edits and a little inspiration.</p><a class="text-link footer-link" href="#top">Say hello ↗</a></div>
-    </div><div class="footer-bottom"><span>© 2026 Gavdevi Fashion Center. All rights reserved.</span><span>MADE FOR THE WAY YOU FEEL.</span></div>
-  </footer>
+        <!-- Technical Skills Section -->
+        <section id="skills">
+            <h2>Core Competencies</h2>
+            <div class="skills-showcase">
+                <div class="skill-category">
+                    <h3>Web Basics</h3>
+                    <div class="tag-cloud">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>DevOps & Cloud Core</h3>
+                    <div class="tag-cloud">
+                        <span>Git / GitHub</span>
+                        <span>Docker Basics</span>
+                        <span>Linux Fundamentals</span>
+                        <span>Automation Concepts</span>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-  <div id="cartOverlay" class="overlay hidden"></div>
-  <aside id="cartDrawer" class="cart-drawer" aria-label="Shopping bag" aria-hidden="true">
-    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your bag <span id="drawerItemCount"></span></h2></div><button id="closeCartBtn" class="close-btn" aria-label="Close bag">×</button></div>
-    <div id="cartItems" class="cart-items"></div>
-    <div class="drawer-foot"><div class="subtotal"><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div><p>Shipping and taxes calculated at checkout.</p><button id="checkoutBtn" class="button button-dark full-width">Continue to checkout ↗</button></div>
-  </aside>
-  <div id="quickViewModal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Collection details"><div class="modal-card"><button id="closeModalBtn" class="close-btn modal-close" aria-label="Close preview">×</button><div id="modalBody" class="modal-body"></div></div></div>
-  <script src="js/script.js"></script>
+        <!-- Projects Section (Managed dynamically by script.js) -->
+        <section id="projects">
+            <h2>Featured Infrastructure & Labs</h2>
+            <div class="grid">
+                <!-- JavaScript automatically inserts your project cards here -->
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Connect With Me</h2>
+            <p class="contact-prompt">Let's discuss automated workflows, cloud environments, or share learning resources. Reach out directly via email:</p>
+            
+            <div class="contact-methods">
+                <a href="mailto:mayursopanbhoir@gmail.com" class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <span>mayursopanbhoir@gmail.com</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mayur Bhoir. Building step by step.</p>
+    </footer>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
 </body>
 </html>
