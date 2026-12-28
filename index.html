@@ -4,117 +4,188 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#070b14">
+    <meta name="description" content="Mayur Bhoir - DevOps enthusiast exploring cloud infrastructure, CI/CD, Docker, AWS and automation.">
 
     <title>Mayur Bhoir | DevOps Enthusiast</title>
 
-    <!-- External CSS -->
-    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- Font Awesome Icons -->
-    <link
-        rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-    >
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script src="./script.js" defer></script>
 </head>
 
 <body>
+    <div class="scroll-progress" id="scroll-progress"></div>
 
-    <!-- Header -->
-    <header>
-        <div class="logo">
-            <strong>Mayur Bhoir</strong>
-        </div>
+    <!-- NAVIGATION -->
+    <header class="site-header">
+        <a href="#home" class="logo">
+            <span class="logo-mark">&lt;/&gt;</span>
+            Mayur<span class="accent">.Bhoir</span>
+        </a>
 
-        <nav>
-            <a href="#about">About Me</a>
-            <a href="#skills">Core Stack</a>
-            <a href="#projects">Explore Projects</a>
-            <a href="#contact">Connect</a>
+        <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation" aria-expanded="false"
+                aria-controls="primary-nav">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav id="primary-nav">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About Me</a>
+            <a href="#skills" class="nav-link">Core Stack</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#contact" class="nav-link">Connect</a>
         </nav>
     </header>
 
     <main>
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="hero-copy">
+                <div class="eyebrow reveal">
+                    <span class="status-dot"></span>
+                    LEARNING · BUILDING · AUTOMATING
+                </div>
 
-        <!-- Hero Section -->
-        <section class="hero-container">
+                <p class="hero-kicker reveal">Hello, world! I'm</p>
 
-            <div class="hero-text-side">
-                <span class="badge">Learning & Growing</span>
+                <h1 class="hero-title reveal">
+                    Mayur <span>Bhoir</span>
+                </h1>
 
-                <h1>A DevOps Enthusiast</h1>
+                <div class="role-line reveal">
+                    <span>I am a</span>
+                    <span id="typed-role" class="typed-role">DevOps Enthusiast</span>
+                    <span class="typing-caret"></span>
+                </div>
 
-                <p class="hero-tagline">
+                <p class="hero-tagline reveal">
                     I am deeply passionate about automating infrastructure,
                     exploring CI/CD systems, and understanding how modern
                     cloud engineering solves complex scale problems.
                 </p>
 
-                <div class="cta-group">
-                    <a href="#contact" class="btn btn-primary" id="click-btn">
-                        Let's Connect
+                <div class="hero-actions reveal">
+                    <a href="#contact" class="button button-primary" id="click-btn">
+                        Let's Connect <i class="fa-solid fa-arrow-right"></i>
                     </a>
 
-                    <a href="#projects" class="btn btn-secondary">
-                        View My Journey
+                    <a href="#projects" class="button button-ghost">
+                        View My Journey <i class="fa-solid fa-terminal"></i>
                     </a>
+                </div>
+
+                <div class="hero-footnote reveal">
+                    <span>01 /</span>
+                    Building reliable systems, one step at a time.
                 </div>
             </div>
 
-            <!-- Profile Image -->
-            <div class="hero-image-side">
+            <!-- PROFILE IMAGE -->
+            <div class="hero-visual reveal">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
                 <div class="profile-frame">
+                    <div class="profile-topline">
+                        <span>● PROFILE.JPG</span>
+                        <span>MB_01</span>
+                    </div>
 
                     <img
                         src="https://raw.githubusercontent.com/mayursbbhoir/myportfolio/main/Mayur_Bhoir_Image.jpg"
                         alt="Mayur Bhoir Profile Photo"
                         class="profile-img"
                         loading="eager"
-                        onerror="this.onerror=null; this.alt='Profile image could not be loaded';"
                     >
 
+                    <div class="profile-scan"></div>
+
+                    <div class="profile-caption">
+                        DEVOPS / CLOUD
+                    </div>
+                </div>
+
+                <div class="floating-chip chip-top">
+                    <i class="fa-brands fa-docker"></i> Docker
+                </div>
+
+                <div class="floating-chip chip-bottom">
+                    <i class="fa-brands fa-aws"></i> AWS Cloud
                 </div>
             </div>
-
         </section>
 
-        <!-- About Me -->
-        <section id="about">
-            <h2>About Me</h2>
+        <!-- ABOUT -->
+        <section class="section-block reveal" id="about">
+            <div class="section-heading">
+                <span class="section-index">01 — INTRODUCTION</span>
+                <h2>About <span>Me</span></h2>
+            </div>
 
-            <p>
-                I am a Bachelors of Computer Engineering graduate with
-                hands-on experience building automated, cloud-native
-                environments. I bridge the gap between application
-                environments and infrastructure by engineering Jenkins
-                declarative CI/CD pipelines, containerizing systems with
-                Docker, and provisioning hosting solutions on AWS cloud
-                platforms. Driven by data and operational visibility,
-                I also specialize in setting up centralized log management
-                and real-time threat monitoring systems using the ELK Stack.
-                I am eager to contribute my automation skills to engineering
-                workflows while continuing to learn and implement robust,
-                scalable infrastructure.
-            </p>
+            <div class="about-panel">
+                <div class="about-icon">
+                    <i class="fa-solid fa-user-astronaut"></i>
+                </div>
+
+                <div>
+                    <p>
+                        I am a Bachelors of Computer Engineering graduate with
+                        hands-on experience building automated, cloud-native
+                        environments. I bridge the gap between application
+                        environments and infrastructure by engineering Jenkins
+                        declarative CI/CD pipelines, containerizing systems with
+                        Docker, and provisioning hosting solutions on AWS cloud
+                        platforms. Driven by data and operational visibility,
+                        I also specialize in setting up centralized log management
+                        and real-time threat monitoring systems using the ELK Stack.
+                        I am eager to contribute my automation skills to engineering
+                        workflows while continuing to learn and implement robust,
+                        scalable infrastructure.
+                    </p>
+
+                    <div class="about-meta">
+                        <span><i class="fa-solid fa-code"></i> Infrastructure mindset</span>
+                        <span><i class="fa-solid fa-cloud"></i> Cloud curious</span>
+                        <span><i class="fa-solid fa-gears"></i> Automation focused</span>
+                    </div>
+                </div>
+            </div>
         </section>
 
-        <!-- Technical Skills -->
-        <section id="skills">
-            <h2>Core Competencies</h2>
+        <!-- SKILLS -->
+        <section class="section-block reveal" id="skills">
+            <div class="section-heading">
+                <span class="section-index">02 — TOOLKIT</span>
+                <h2>Core <span>Competencies</span></h2>
+            </div>
 
             <div class="skills-showcase">
-
-                <div class="skill-category">
+                <article class="skill-category">
+                    <div class="skill-icon">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
                     <h3>Web Basics</h3>
+                    <p>The foundations behind responsive web experiences.</p>
 
                     <div class="tag-cloud">
                         <span>HTML5</span>
                         <span>CSS3</span>
                         <span>JavaScript</span>
                     </div>
-                </div>
+                </article>
 
-                <div class="skill-category">
-                    <h3>DevOps & Cloud Core</h3>
+                <article class="skill-category">
+                    <div class="skill-icon">
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+                    </div>
+                    <h3>DevOps &amp; Cloud Core</h3>
+                    <p>Tools and concepts for infrastructure workflows.</p>
 
                     <div class="tag-cloud">
                         <span>Git / GitHub</span>
@@ -122,52 +193,74 @@
                         <span>Linux Fundamentals</span>
                         <span>Automation Concepts</span>
                     </div>
-                </div>
-
+                </article>
             </div>
         </section>
 
-        <!-- Projects -->
-        <section id="projects">
-            <h2>Featured Infrastructure & Labs</h2>
-
-            <div class="grid">
-                <!-- Project cards generated by script.js -->
+        <!-- PROJECTS -->
+        <section class="section-block reveal" id="projects">
+            <div class="section-heading">
+                <span class="section-index">03 — SELECTED WORK</span>
+                <h2>Featured Infrastructure <span>&amp; Labs</span></h2>
             </div>
-        </section>
 
-        <!-- Contact -->
-        <section id="contact">
-            <h2>Connect With Me</h2>
-
-            <p class="contact-prompt">
-                Let's discuss automated workflows, cloud environments,
-                or share learning resources. Reach out directly via email:
+            <p class="section-intro">
+                A growing collection of experiments, practice environments and technical learning.
             </p>
 
-            <div class="contact-methods">
-
-                <a href="mailto:mayursopanbhoir@gmail.com"
-                   class="contact-card">
-
-                    <i class="fas fa-envelope"></i>
-
-                    <span>mayursopanbhoir@gmail.com</span>
-
-                </a>
-
+            <div class="projects-grid" id="projects-grid">
+                <!-- JavaScript generates project cards here -->
             </div>
         </section>
 
+        <!-- CONTACT -->
+        <section class="section-block reveal" id="contact">
+            <div class="section-heading">
+                <span class="section-index">04 — GET IN TOUCH</span>
+                <h2>Let's <span>Connect</span></h2>
+            </div>
+
+            <div class="contact-panel">
+                <div>
+                    <p class="contact-prompt">
+                        Let's discuss automated workflows, cloud environments,
+                        or share learning resources. Reach out directly via email:
+                    </p>
+
+                    <a href="mailto:mayursopanbhoir@gmail.com" class="contact-card">
+                        <span class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </span>
+
+                        <span>
+                            <small>EMAIL ME</small>
+                            <strong>mayursopanbhoir@gmail.com</strong>
+                        </span>
+
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+
+                <div class="contact-decoration" aria-hidden="true">
+                    { / }
+                </div>
+            </div>
+        </section>
     </main>
 
-    <!-- Footer -->
-    <footer>
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <a class="footer-logo" href="#home">&lt;MB /&gt;</a>
+
         <p>&copy; 2026 Mayur Bhoir. Building step by step.</p>
+
+        <a href="#home" class="back-top-inline">
+            BACK TO TOP <i class="fa-solid fa-arrow-up"></i>
+        </a>
     </footer>
 
-    <!-- External JavaScript -->
-    <script src="./script.js"></script>
-
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
 </body>
 </html>
