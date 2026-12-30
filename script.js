@@ -6,10 +6,44 @@
 
 
 /* =============================================
+   PROJECT DATA
+   Add or edit your projects here.
+============================================= */
+
+const portfolioProjects = [
+
+    {
+        title: "Automated Development Environment",
+
+        description:
+            "Configured local virtualized workspaces utilizing Git hooks to manage script configurations cleanly across environments.",
+
+        icon: "fa-code-branch",
+
+        label: "DEVELOPMENT WORKFLOW"
+    },
+
+    {
+        title: "Container Exploration Lab",
+
+        description:
+            "Practiced packaging basic runtime tools into multi-stage container structures to analyze memory footprint improvements.",
+
+        icon: "fa-box",
+
+        label: "CONTAINERIZATION"
+    }
+
+];
+
+
+/* =============================================
    INITIALIZE WEBSITE
 ============================================= */
 
 document.addEventListener("DOMContentLoaded", () => {
+
+    initializeProjects();
 
     initializeMobileNavigation();
 
@@ -25,9 +59,103 @@ document.addEventListener("DOMContentLoaded", () => {
 
     initializeProjectGlow();
 
-    initializeProfileImage();
-
 });
+
+
+/* =============================================
+   GENERATE PROJECT CARDS
+============================================= */
+
+function initializeProjects() {
+
+    const grid = document.querySelector("#projects-grid");
+
+    if (!grid) return;
+
+    grid.replaceChildren();
+
+    portfolioProjects.forEach((project, index) => {
+
+        const card = document.createElement("article");
+
+        card.className = "project-card";
+
+
+        // Project Top
+
+        const top = document.createElement("div");
+
+        top.className = "project-top";
+
+
+        // Project Icon
+
+        const iconWrap = document.createElement("span");
+
+        iconWrap.className = "project-icon";
+
+
+        const icon = document.createElement("i");
+
+        icon.className =
+            `fa-solid ${project.icon || "fa-terminal"}`;
+
+        icon.setAttribute("aria-hidden", "true");
+
+        iconWrap.appendChild(icon);
+
+
+        // Project Number
+
+        const number = document.createElement("span");
+
+        number.className = "project-index";
+
+        number.textContent =
+            `LAB_${String(index + 1).padStart(2, "0")}`;
+
+
+        top.append(iconWrap, number);
+
+
+        // Project Title
+
+        const title = document.createElement("h3");
+
+        title.textContent = project.title;
+
+
+        // Project Description
+
+        const description = document.createElement("p");
+
+        description.textContent = project.description;
+
+
+        // Project Label
+
+        const label = document.createElement("span");
+
+        label.className = "project-label";
+
+        label.textContent =
+            project.label || "PERSONAL LAB";
+
+
+        // Assemble Card
+
+        card.append(
+            top,
+            title,
+            description,
+            label
+        );
+
+        grid.appendChild(card);
+
+    });
+
+}
 
 
 /* =============================================
@@ -530,10 +658,6 @@ function initializeTypingEffect() {
 
 /* =============================================
    PROJECT CARD POINTER GLOW
-
-   Project cards are now written directly
-   in HTML. JavaScript only handles the
-   interactive mouse glow effect.
 ============================================= */
 
 function initializeProjectGlow() {
@@ -621,6 +745,17 @@ function initializeProfileImage() {
     });
 
 }
+
+
+/* =============================================
+   INITIALIZE PROFILE IMAGE
+============================================= */
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    initializeProfileImage();
+
+});
 
 
 /* =============================================
