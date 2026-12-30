@@ -9,92 +9,152 @@
 
     <title>Mayur Bhoir | DevOps Enthusiast</title>
 
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="./style.css">
+    <!-- Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- JavaScript -->
     <script src="./script.js" defer></script>
 </head>
 
 <body>
+
+    <!-- Scroll Progress -->
     <div class="scroll-progress" id="scroll-progress"></div>
 
-    <!-- NAVIGATION -->
+    <!-- Background Effects -->
+    <div class="background-glow background-glow-one"></div>
+    <div class="background-glow background-glow-two"></div>
+
+    <!-- Navigation -->
     <header class="site-header">
+
         <a href="#home" class="logo">
             <span class="logo-mark">&lt;/&gt;</span>
             Mayur<span class="accent">.Bhoir</span>
         </a>
 
-        <button class="menu-toggle" id="menu-toggle"
-                aria-label="Open navigation" aria-expanded="false"
-                aria-controls="primary-nav">
-            <span></span><span></span><span></span>
+        <button
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Open navigation"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+            type="button">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
         </button>
 
         <nav id="primary-nav">
+
             <a href="#home" class="nav-link active">Home</a>
             <a href="#about" class="nav-link">About Me</a>
             <a href="#skills" class="nav-link">Core Stack</a>
             <a href="#projects" class="nav-link">Projects</a>
             <a href="#contact" class="nav-link">Connect</a>
+
         </nav>
+
     </header>
 
+
     <main>
-        <!-- HERO -->
+
+        <!-- HERO SECTION -->
         <section class="hero" id="home">
+
             <div class="hero-copy">
+
                 <div class="eyebrow reveal">
+
                     <span class="status-dot"></span>
+
                     LEARNING · BUILDING · AUTOMATING · WORKING @ ACCENTURE
+
                 </div>
 
-                <p class="hero-kicker reveal">Hello, Recruiters! I'm</p>
+                <p class="hero-kicker reveal">
+                    Hello, Recruiters! I'm
+                </p>
 
                 <h1 class="hero-title reveal">
                     Mayur <span>Bhoir</span>
                 </h1>
 
                 <div class="role-line reveal">
+
                     <span>I am a</span>
-                    <span id="typed-role" class="typed-role">DevOps Enthusiast</span>
+
+                    <span id="typed-role" class="typed-role">
+                        DevOps Enthusiast
+                    </span>
+
                     <span class="typing-caret"></span>
+
                 </div>
 
                 <p class="hero-tagline reveal">
+
                     I am deeply passionate about automating infrastructure,
                     exploring CI/CD systems, and understanding how modern
                     cloud engineering solves complex scale problems.
+
                 </p>
 
                 <div class="hero-actions reveal">
-                    <a href="#contact" class="button button-primary" id="click-btn">
-                        Let's Connect <i class="fa-solid fa-arrow-right"></i>
+
+                    <a href="#contact" class="button button-primary">
+
+                        Let's Connect
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
                     </a>
 
                     <a href="#projects" class="button button-ghost">
-                        View My Journey <i class="fa-solid fa-terminal"></i>
+
+                        View My Journey
+
+                        <i class="fa-solid fa-terminal"></i>
+
                     </a>
+
                 </div>
 
                 <div class="hero-footnote reveal">
+
                     <span>01 /</span>
+
                     Building reliable systems, one step at a time.
+
                 </div>
+
             </div>
 
-            <!-- PROFILE IMAGE -->
-            <div class="hero-visual reveal">
+
+            <!-- PROFILE VISUAL -->
+            <div class="hero-visual">
+
                 <div class="orbit orbit-one"></div>
                 <div class="orbit orbit-two"></div>
 
                 <div class="profile-frame">
+
                     <div class="profile-topline">
+
                         <span>● PROFILE.JPG</span>
                         <span>MB_01</span>
+
                     </div>
 
                     <img
@@ -102,61 +162,82 @@
                         alt="Mayur Bhoir Profile Photo"
                         class="profile-img"
                         loading="eager"
-                    >
+                        fetchpriority="high">
 
                     <div class="profile-scan"></div>
 
                     <div class="profile-caption">
                         DEVOPS / CLOUD
                     </div>
+
                 </div>
-                <!-- Top Left -->
-               <div class="floating-chip chip-top-left">
-                <i class="fa-brands fa-docker"></i> Docker
-               </div>
 
-                <!-- Top Right -->
-               <div class="floating-chip chip-top-right">
-                <i class="fa-brands fa-ubuntu"></i> Ubuntu
+
+                <!-- Floating Technology Chips -->
+
+                <div class="floating-chip chip-top-left">
+                    <i class="fa-brands fa-docker"></i>
+                    Docker
+                </div>
+
+                <div class="floating-chip chip-top-right">
+                    <i class="fa-brands fa-ubuntu"></i>
+                    Ubuntu
+                </div>
+
+                <div class="floating-chip chip-mid-left">
+                    <i class="fa-solid fa-chart-line"></i>
+                    Monitoring
+                </div>
+
+                <div class="floating-chip chip-mid-right">
+                    <i class="fa-solid fa-dharmachakra"></i>
+                    Kubernetes
+                </div>
+
+                <div class="floating-chip chip-bottom-left">
+                    <i class="fa-brands fa-aws"></i>
+                    AWS Cloud
+                </div>
+
+                <div class="floating-chip chip-bottom-right">
+                    <i class="fa-brands fa-jenkins"></i>
+                    Jenkins
+                </div>
+
             </div>
 
-               <!-- Middle Left -->
-               <div class="floating-chip chip-mid-left">
-                <i class="fa-solid fa-chart-line"></i> Monitoring
-               </div>
-
-               <!-- Middle Right -->
-               <div class="floating-chip chip-mid-right">
-                <i class="fa-solid fa-dharmachakra"></i> Kubernetes
-               </div>
-
-               <!-- Bottom Left -->
-               <div class="floating-chip chip-bottom-left">
-                <i class="fa-brands fa-aws"></i> AWS Cloud
-               </div>
-
-               <!-- Bottom Right -->
-               <div class="floating-chip chip-bottom-right">
-                <i class="fa-brands fa-jenkins"></i> Jenkins
-               </div>
-
-            </div>
         </section>
 
-        <!-- ABOUT -->
+
+        <!-- ABOUT SECTION -->
         <section class="section-block reveal" id="about">
+
             <div class="section-heading">
-                <span class="section-index">01 — INTRODUCTION</span>
-                <h2>About <span>Me</span></h2>
+
+                <span class="section-index">
+                    01 — INTRODUCTION
+                </span>
+
+                <h2>
+                    About <span>Me</span>
+                </h2>
+
             </div>
 
+
             <div class="about-panel">
+
                 <div class="about-icon">
+
                     <i class="fa-solid fa-user-astronaut"></i>
+
                 </div>
 
                 <div>
+
                     <p>
+
                         I am a Bachelors of Computer Engineering graduate with
                         hands-on experience building automated, cloud-native
                         environments. I bridge the gap between application
@@ -169,120 +250,234 @@
                         I am eager to contribute my automation skills to engineering
                         workflows while continuing to learn and implement robust,
                         scalable infrastructure.
+
                     </p>
 
+
                     <div class="about-meta">
-                        <span><i class="fa-solid fa-code"></i> Infrastructure mindset</span>
-                        <span><i class="fa-solid fa-cloud"></i> Cloud curious</span>
-                        <span><i class="fa-solid fa-gears"></i> Automation focused</span>
+
+                        <span>
+                            <i class="fa-solid fa-code"></i>
+                            Infrastructure mindset
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-cloud"></i>
+                            Cloud curious
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-gears"></i>
+                            Automation focused
+                        </span>
+
                     </div>
+
                 </div>
+
             </div>
+
         </section>
 
-        <!-- SKILLS -->
+
+        <!-- SKILLS SECTION -->
         <section class="section-block reveal" id="skills">
+
             <div class="section-heading">
-                <span class="section-index">02 — TOOLKIT</span>
-                <h2>Core <span>Competencies</span></h2>
+
+                <span class="section-index">
+                    02 — TOOLKIT
+                </span>
+
+                <h2>
+                    Core <span>Competencies</span>
+                </h2>
+
             </div>
 
+
             <div class="skills-showcase">
+
                 <article class="skill-category">
+
                     <div class="skill-icon">
                         <i class="fa-solid fa-laptop-code"></i>
                     </div>
+
                     <h3>Web Basics</h3>
-                    <p>The foundations behind responsive web experiences.</p>
+
+                    <p>
+                        The foundations behind responsive web experiences.
+                    </p>
 
                     <div class="tag-cloud">
+
                         <span>HTML5</span>
                         <span>CSS3</span>
                         <span>JavaScript</span>
+
                     </div>
+
                 </article>
 
+
                 <article class="skill-category">
+
                     <div class="skill-icon">
                         <i class="fa-solid fa-cloud-arrow-up"></i>
                     </div>
+
                     <h3>DevOps &amp; Cloud Core</h3>
-                    <p>Tools and concepts for infrastructure workflows.</p>
+
+                    <p>
+                        Tools and concepts for infrastructure workflows.
+                    </p>
 
                     <div class="tag-cloud">
+
                         <span>Git / GitHub</span>
                         <span>Docker Basics</span>
                         <span>Linux Fundamentals</span>
                         <span>Automation Concepts</span>
+
                     </div>
+
                 </article>
+
             </div>
+
         </section>
 
-        <!-- PROJECTS -->
+
+        <!-- PROJECTS SECTION -->
         <section class="section-block reveal" id="projects">
+
             <div class="section-heading">
-                <span class="section-index">03 — SELECTED WORK</span>
-                <h2>Featured Infrastructure <span>&amp; Labs</span></h2>
+
+                <span class="section-index">
+                    03 — SELECTED WORK
+                </span>
+
+                <h2>
+                    Featured Infrastructure <span>&amp; Labs</span>
+                </h2>
+
             </div>
 
             <p class="section-intro">
-                A growing collection of experiments, practice environments and technical learning.
+
+                A growing collection of experiments, practice environments
+                and technical learning.
+
             </p>
 
             <div class="projects-grid" id="projects-grid">
-                <!-- JavaScript generates project cards here -->
+
+                <!-- Project cards generated through JavaScript -->
+
             </div>
+
         </section>
 
-        <!-- CONTACT -->
+
+        <!-- CONTACT SECTION -->
         <section class="section-block reveal" id="contact">
+
             <div class="section-heading">
-                <span class="section-index">04 — GET IN TOUCH</span>
-                <h2>Let's <span>Connect</span></h2>
+
+                <span class="section-index">
+                    04 — GET IN TOUCH
+                </span>
+
+                <h2>
+                    Let's <span>Connect</span>
+                </h2>
+
             </div>
 
+
             <div class="contact-panel">
+
                 <div>
+
                     <p class="contact-prompt">
+
                         Let's discuss automated workflows, cloud environments,
                         or share learning resources. Reach out directly via email:
+
                     </p>
 
-                    <a href="mailto:mayursopanbhoir@gmail.com" class="contact-card">
+
+                    <a
+                        href="mailto:mayursopanbhoir@gmail.com"
+                        class="contact-card">
+
                         <span class="contact-icon">
-                            <i class="fas fa-envelope"></i>
+
+                            <i class="fa-solid fa-envelope"></i>
+
                         </span>
 
                         <span>
+
                             <small>EMAIL ME</small>
-                            <strong>mayursopanbhoir@gmail.com</strong>
+
+                            <strong>
+                                mayursopanbhoir@gmail.com
+                            </strong>
+
                         </span>
 
                         <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
                     </a>
+
                 </div>
+
 
                 <div class="contact-decoration" aria-hidden="true">
                     { / }
                 </div>
+
             </div>
+
         </section>
+
     </main>
+
 
     <!-- FOOTER -->
     <footer class="site-footer">
-        <a class="footer-logo" href="#home">&lt;MB /&gt;</a>
 
-        <p>&copy; 2026 Mayur Bhoir. Building step by step.</p>
+        <a class="footer-logo" href="#home">
+            &lt;MB /&gt;
+        </a>
+
+        <p>
+            &copy; 2026 Mayur Bhoir. Building step by step.
+        </p>
 
         <a href="#home" class="back-top-inline">
-            BACK TO TOP <i class="fa-solid fa-arrow-up"></i>
+
+            BACK TO TOP
+
+            <i class="fa-solid fa-arrow-up"></i>
+
         </a>
+
     </footer>
 
-    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+
+    <!-- BACK TO TOP BUTTON -->
+    <button
+        class="back-to-top"
+        id="back-to-top"
+        aria-label="Back to top"
+        type="button">
+
         <i class="fa-solid fa-arrow-up"></i>
+
     </button>
+
 </body>
 </html>
